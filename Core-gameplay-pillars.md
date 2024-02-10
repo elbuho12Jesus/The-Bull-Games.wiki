@@ -1,9 +1,2 @@
-- Info: title, web (github)
-- Vision (summary of the game in one paragraph)
-- Core gameplay pillars
-- Mood board
-- Story
-- Characters
-- Tech and tools to use
-- Visual Goals
-- Competitors
+The main feature of this character is the fury. He has four attributes strength, agility, vitality, and
+energy. He has skills, the increased damage skill depends on the quantity of vitality this character has.
