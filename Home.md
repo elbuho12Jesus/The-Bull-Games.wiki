@@ -4,3 +4,5 @@
 
 ## Game Title
 Beyond The Rage
+
+## Game Description
