@@ -1,9 +1,0 @@
-- Info: title, web (github)
-- Vision (summary of the game in one paragraph)
-- Core gameplay pillars
-- Mood board
-- Story
-- Characters
-- Tech and tools to use
-- Visual Goals
-- Competitors
