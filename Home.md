@@ -3,8 +3,7 @@
 ![00012-2000033241-a bull wearin___](https://github.com/elbuho12Jesus/The-Bull-Games/assets/55631505/76e9cf4f-515b-42c8-8dc4-0563d1c66f44)
 
 ## Game Title
-Beyond The Rage
-
+![LOGO-BTR](https://github.com/elbuho12Jesus/The-Bull-Games/assets/55631505/f1b9cd8b-2159-4c96-bc45-ec1bd114c21e)
 ## Game Description
 *Beyond The Rage* is a medieval game inspired by Diablo 2, with a view in third person. The character faces against many monsters to level up and to obtain resources to get stronger. So, when he is strong enough, he arrives to the final battle with the infernal specter.\
 \
