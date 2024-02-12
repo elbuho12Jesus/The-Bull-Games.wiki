@@ -10,4 +10,4 @@ His battles against the monsters served not only to cleanse the land but also to
 \
 The final battle awaited, a clash between an ordinary man turned hero and a sinister entity from the depths of the hell.\
 \
-The fate of the village and its people hung in the balance as our protagonist, having grown stronger with every monster defeated, faced the otherworldly landowner in a showdown of epic proportions. In this battle of good versus malevolence, the worker aimed to reclaim the peace stolen from his homeland and ensure that darkness would not triumph over the resilience of the human spirit. \
+The fate of the village and its people hung in the balance as our protagonist, having grown stronger with every monster defeated, faced the otherworldly landowner in a showdown of epic proportions. In this battle of good versus malevolence, the worker aimed to reclaim the peace stolen from his homeland and ensure that darkness would not triumph over the resilience of the human spirit. 
