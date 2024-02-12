@@ -1,6 +1,7 @@
 Exploration: The main character explores the immensity of the medieval world, looking for revenged against *Infernal Specter*. \
 \
-Combat: The main feature of this character is the fury. He has four attributes strength, agility, vitality, and energy. \ 
+Combat: The main feature of this character is the fury. He has four attributes strength, agility, vitality, and energy.
+\
 \
 Power-upgradation: The damage depends on the quantity of vitality the fighter has. He gains power by defeating the monsters. \
 \
