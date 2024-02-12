@@ -1,3 +1,4 @@
+## The core gameplay pillars of Beyond the Rage are:
 **Exploration:** The main character explores the immensity of the medieval world, looking for revenged against *Infernal Specter*.
 \
 \
