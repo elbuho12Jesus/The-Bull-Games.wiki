@@ -22,7 +22,7 @@ Health Points:
 Speed attack:
 * +2
 \
-\
+
 ## Monsters
 Creatures of infra world and animals possessed by an evil force. They do physical damage.
 \
@@ -35,6 +35,6 @@ Health Points:
 Speed attack:
 * 7
 \
-\
+
 ## Infernal Specter
 
