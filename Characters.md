@@ -8,7 +8,7 @@ Physical Damage:
 Health Points:
 * 120
 Magic Damage Fury:
-* (Physical Damage)*\10%*\(Health Points) 
+* (Physical Damage)\*10%\*(Health Points) 
 Speed attack:
 * 10
 \
@@ -21,7 +21,6 @@ Health Points:
 * +15
 Speed attack:
 * +2
-\
 
 ## Monsters
 Creatures of infra world and animals possessed by an evil force. They do physical damage.
@@ -34,7 +33,6 @@ Health Points:
 * 160
 Speed attack:
 * 7
-\
 
 ## Infernal Specter
 
