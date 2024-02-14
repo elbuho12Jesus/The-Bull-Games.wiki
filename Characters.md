@@ -1,29 +1,59 @@
-## Main Fighter
-He is a rural man, who lives in a medieval village. He can deal physical damage and make magical damage, his magical power is that he can enter a furious mode in which he charges his fists with an aura which converts his physical damage into magical and multiplying it by the amount of life he has, He also has an ability that allows him to stun his enemies on the eighth successful hit. He has the ability to level up by completing the necessary experience earned by killing enemies.
+## General properties of characters
+**Health Points:**
+Quantity of life.
 
-**Initial points**
+**Physical Damage:** Damage performed by a hit. 
+
+**Magic Damage:** Damage performed by the effect of a magic ability.
+
+**Physical resistance:** Base defense that reduces the physical damage.   
+
+**Magic resistance:** Base defense that reduces the magical damage.  
+
+**Attack speed:** Refers to how quickly a character can make consecutive attacks within the game.
+
+
+
+
+
+## Main Fighter
+He is a rural man, who lives in a medieval village. He can deal physical damage and make magical damage. His magical power is that he can enter a furious mode in which he charges his punches with an aura which converts his physical damage into magical and multiplies it by the amount of life he has. He also has an ability that allows him to stun his enemies on the seventh successful hit. He has the ability to level up by completing the necessary experience earned by killing enemies.
+
+**Initial values**
+
+Health Points:
+- 120
 
 Physical Damage:
 - min 11
 - max 15
 
-Health Points:
-- 120
-
 Magic Damage Fury:
 - (Physical Damage)\*10%\*(Health Points) 
 
-Speed attack:
+Physical resistance:
+- 2
+
+Magic resistance:
+- 2
+
+Attack speed:
 - 10
 
-**Points for level**
+**Upgrades for each level**
+
+Health Points:
+* +15
 
 Physical Damage:
 * min +4
 * max +4
 
-Health Points:
-* +15
+Physical resistance:
+* +0.5
+
+Magic resistance:
+* +0.5
 
 Speed attack:
 * +2
@@ -31,13 +61,18 @@ Speed attack:
 ## Monsters
 Creatures of infra world and animals possessed by an evil force. They do physical damage.
 
+Health Points:
+* 160
 
 Physical Damage:
 * min 10
 * max 14
 
-Health Points:
-* 160
+Physical resistance:
+* 2
+
+Magic resistance:
+* 2
 
 Speed attack:
 * 7
