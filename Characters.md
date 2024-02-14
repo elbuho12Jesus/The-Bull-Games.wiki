@@ -78,4 +78,22 @@ Speed attack:
 * 7
 
 ## Infernal Specter
+Health Points:
+- 220
+
+Physical Damage:
+- min 20
+- max 25
+
+Magic Damage:
+- tbc
+
+Physical resistance:
+- 20
+
+Magic resistance:
+- 20
+
+Attack speed:
+- 18
 
