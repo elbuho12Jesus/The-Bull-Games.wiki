@@ -78,6 +78,9 @@ Speed attack:
 * 7
 
 ## Infernal Specter
+
+Final boss uses a sword to carry out his attacks. He has a magical attack that he can perform from a medium distance that consists in launching a projectile. His physical attack consist in jumping to the position of his enemy, performing a small combo of 5 hits and then returning to his initial position.
+
 Health Points:
 - 220
 
@@ -85,8 +88,8 @@ Physical Damage:
 - min 20
 - max 25
 
-Magic Damage:
-- tbc
+Magic Damage (projectile):
+- 50
 
 Physical resistance:
 - 20
