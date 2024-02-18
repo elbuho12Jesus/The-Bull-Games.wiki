@@ -42,6 +42,8 @@ In the first challenge area, the protagonist will find his magical skill that wi
 
 Finally, he find the exit to the following level.
 
+**Artistic goal:** Contrast between the quiet and peasant environment that has been torn apart by the encroaching darkness of demons.
+
 ![scene 1](https://github.com/elbuho12Jesus/The-Bull-Games/assets/55631505/739581a9-06ee-4d57-ac5c-22b1bb21a930)
 
 - Scenario 2
