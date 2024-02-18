@@ -53,4 +53,9 @@ In the second stage, which corresponds to the second level, we find a castle, wh
 The area is surrounded by monsters (Possessed Humans) that are represented by the green area.
 Our hero needs to go through the monster area to be able to face the final boss (Infernal Specter).
 
+**Artistic goal**: The scenario wants to represent a castle that has been invaded by an infernal specter, to turn it into its lair.
+It is intended to represent a dark environment that provokes fear and suspense.
+
+Finally, the final boss area is a narrow room to make the player feel trapped with an imposing and horrifying beast.
+
 ![scene 2](https://github.com/elbuho12Jesus/The-Bull-Games/assets/55631505/2272bc4e-c28d-4006-afe1-1658e071d676)
