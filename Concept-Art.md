@@ -10,6 +10,12 @@ The Bull Fighter represents a bull that was possessed by the soul of a demon, wh
 
 ![minotaur](https://github.com/elbuho12Jesus/The-Bull-Games/assets/55631505/b514a199-4181-40e3-bcc4-3df90910528b)
 
+2. Possessed human
+
+This character wants to represent a human who has been possessed by a demon, which made his body invert and made him walk on 4 limbs.
+
+![possessed_human](https://github.com/elbuho12Jesus/The-Bull-Games/assets/55631505/3397f9e5-82f6-46bd-a6f7-8fb88c5d2201)
+
 - Infernal Specter
 
 To make Infernal Specter, I thought about making a terrifying demon who could have much strength, be scary, and also be very agile, who has claws to hurt his enemy and horns to represent that he is a demon.
