@@ -3,6 +3,13 @@
 ![Moodboard_BTR](https://github.com/elbuho12Jesus/The-Bull-Games/assets/55631505/9febf258-f973-4201-a381-a30b3179c2e8)
 
 **Characters description**
+- Main character:
+
+The main character is a simple human, who belongs to the medieval world.
+
+![main](https://github.com/elbuho12Jesus/The-Bull-Games/assets/55631505/97de7055-a53b-42ba-942b-29e09f0ac594)
+
+
 - Monsters:
 1. Bull Fighter
 
