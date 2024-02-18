@@ -12,7 +12,7 @@ Quantity of life.
 
 **Attack speed:** Refers to how quickly a character can make consecutive attacks within the game.
 
-
+**Energy:** The Main Fighter needs to consume this energy every time they perform their magic skill and it regenerates after killing a monster.
 
 
 
@@ -29,6 +29,7 @@ Physical Damage:
 - max 15
 
 Magic Damage Fury:
+- Spend 10 points of energy 
 - (Physical Damage)\*10%\*(Health Points) 
 
 Physical resistance:
@@ -39,6 +40,9 @@ Magic resistance:
 
 Attack speed:
 - 10
+
+Energy:
+- 20
 
 **Upgrades for each level**
 
@@ -57,6 +61,9 @@ Magic resistance:
 
 Speed attack:
 * +2
+
+Energy:
+- +5
 
 ## Monsters
 
