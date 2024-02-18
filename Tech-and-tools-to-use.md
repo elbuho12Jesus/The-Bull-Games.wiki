@@ -1,5 +1,5 @@
 ## Game Engine
-I used [**Ogre-Next**](https://www.ogre3d.org/) Engine, an open source Engine based on C++ and **OpenGL 3**.
+I used [**Ogre-Next**](https://www.ogre3d.org/) Engine, an open source Engine based on **C++** and **OpenGL 3**.
 
 ## Graphics
 I created the base meshes of the characters with **Maya 3D** and **Z-brush**. I used **Substance3d-painter** for the characters' textures. I used the **Mixamo** for the animations.
