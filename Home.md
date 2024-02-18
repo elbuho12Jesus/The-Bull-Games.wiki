@@ -6,8 +6,4 @@
 ![logo2](https://github.com/elbuho12Jesus/The-Bull-Games/assets/55631505/a8288969-d781-4d51-ac56-82af826e4b6f)
 
 ## Game Description
-*Beyond The Rage* is a medieval game inspired by Diablo 2, with a view in third person. The character faces against many monsters to level up and to obtain resources to get stronger. So, when he is strong enough, he arrives to the final battle with the infernal specter.\
-\
-In *Beyond The Rage*, the player embarks on an open-world adventure, assuming the role of the protagonist engaged in battles against underworld monsters. The ultimate goal is to conquer the final adversary, infernal specter, in order to save his people.\
-\
-Due to its peculiarities, the genre of the videogame would be not only an isometric medieval fantasy RPG, but it could also be classified as an action genre.
+In *Beyond The Rage*, the player dives into a captivating medieval world reminiscent of Diablo 2, experiencing it all from a third-person perspective. As the character, you'll confront a myriad of monstrous foes, battling through them to level up and gather vital resources to bolster your strength. Your journey is an open-world adventure, filled with perilous encounters and thrilling challenges as you strive towards the ultimate goal: facing off against the dreaded infernal specter to rescue your people and restore peace to the land.
