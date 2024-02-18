@@ -8,4 +8,4 @@ experience.
 ## Average game length
 The average game length is estimated to be from 15 to 30 minutes.
 ## Game Competitor
-Any RPG medieval videogame, such as DarkSouls, Dante’s Inferno, etc.
+Any RPG medieval videogame, such as DarkSouls, Dante’s Inferno, Diablo series, etc.
