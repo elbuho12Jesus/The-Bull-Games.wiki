@@ -31,5 +31,4 @@ To make Infernal Specter, I thought about making a terrifying demon who could ha
 
 **Description of architecture**
 
-**Description of events**
 
