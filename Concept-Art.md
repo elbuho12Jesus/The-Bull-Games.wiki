@@ -31,4 +31,9 @@ To make Infernal Specter, I thought about making a terrifying demon who could ha
 
 **Description of architecture**
 
+- Scenario 1
 
+![scene 1](https://github.com/elbuho12Jesus/The-Bull-Games/assets/55631505/739581a9-06ee-4d57-ac5c-22b1bb21a930)
+
+- Scenario 2
+![scene 2](https://github.com/elbuho12Jesus/The-Bull-Games/assets/55631505/2272bc4e-c28d-4006-afe1-1658e071d676)
