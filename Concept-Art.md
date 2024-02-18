@@ -33,6 +33,15 @@ To make Infernal Specter, I thought about making a terrifying demon who could ha
 
 - Scenario 1
 
+The peasant's village is represented on the map.
+Here, the houses and the farm are found, on the left side, in yellow.
+
+The main character is forced to go through the monster area and defeat them (green color), because the first challenge area is blocked by rocks that are represented by gray color.
+
+In the first challenge area, the protagonist will find his magical skill that will help him become stronger.
+
+Finally, he find the exit to the following level.
+
 ![scene 1](https://github.com/elbuho12Jesus/The-Bull-Games/assets/55631505/739581a9-06ee-4d57-ac5c-22b1bb21a930)
 
 - Scenario 2
