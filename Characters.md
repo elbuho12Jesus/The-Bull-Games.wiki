@@ -59,7 +59,10 @@ Speed attack:
 * +2
 
 ## Monsters
-Creatures of infra world and animals possessed by an evil force. They do physical damage.
+
+There are two kinds of monsters: Bull Fighters and Possessed Humans.
+
+They are creatures possessed by an evil force. They do physical damage.
 
 Health Points:
 * 160
@@ -79,7 +82,7 @@ Speed attack:
 
 ## Infernal Specter
 
-Final boss uses a sword to carry out his attacks. He has a magical attack that he can perform from a medium distance that consists in launching a projectile. His physical attack consist in jumping to the position of his enemy, performing a small combo of 5 hits and then returning to his initial position.
+Final boss uses a his claws to carry out his attacks. He has a magical attack that he can perform from a medium distance that consists in launching a projectile. His physical attack consist in jumping to the position of his enemy, performing a small combo of 5 hits and then returning to his initial position.
 
 Health Points:
 - 220
