@@ -33,7 +33,7 @@ To make Infernal Specter, I thought about making a terrifying demon who could ha
 
 - Scenario 1
 
-The peasant's village is represented on the map.
+The first scenario, corresponding to the first level, is set in an open world map. The peasant's village is represented on the map.
 Here, the houses and the farm are found, on the left side, in yellow.
 
 The main character is forced to go through the monster (Bull fighters) area and defeat them (green color), because the first challenge area is blocked by rocks that are represented by gray color.
