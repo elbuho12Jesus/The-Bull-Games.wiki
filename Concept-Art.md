@@ -2,7 +2,7 @@
 ## Mood board
 ![Moodboard_BTR](https://github.com/elbuho12Jesus/The-Bull-Games/assets/55631505/9febf258-f973-4201-a381-a30b3179c2e8)
 ## Visual Goals
-**Characters description**
+### Characters description
 - Main Fighter:
 
 The main character is a simple human, who belongs to the medieval world.
@@ -30,7 +30,7 @@ When designing the Infernal Specter, I aimed to create a scary demon with lots o
 
 ![infernal_specter](https://github.com/elbuho12Jesus/The-Bull-Games/assets/55631505/65557eae-a22f-4889-9d9b-6970fe28a922)
 
-**Description of architecture**
+### Description of Scenarios
 
 - Scenario 1
 
@@ -60,3 +60,11 @@ It is intended to represent a dark environment that provokes fear and suspense.
 Finally, the final boss area is a narrow room to make the player feel trapped with an imposing and horrifying beast.
 
 ![scene 2](https://github.com/elbuho12Jesus/The-Bull-Games/assets/55631505/2272bc4e-c28d-4006-afe1-1658e071d676)
+
+- Third-Person Perspective
+
+Here is the ideal perspective of the character in the gameplay.
+
+In the red circle on the left are represented the Health Points, while on the blue circle on the right, the amount of energy stored to use his magic skill.
+![Third_Person](https://github.com/elbuho12Jesus/The-Bull-Games/assets/55631505/29111f4d-c806-48e4-9914-4bb3d0c63fe6)
+
