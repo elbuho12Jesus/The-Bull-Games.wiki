@@ -7,6 +7,8 @@
 
 The main character is a simple human, who belongs to the medieval world.
 
+**Artistic goal:** Visual representation of the protagonist's journey from ordinary citizen to heroic savior. As he levels up, he loses his humanity and displays features such as claws, red eyes, and a hump.
+
 ![main](https://github.com/elbuho12Jesus/The-Bull-Games/assets/55631505/97de7055-a53b-42ba-942b-29e09f0ac594)
 
 
