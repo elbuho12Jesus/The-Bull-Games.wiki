@@ -3,7 +3,7 @@
 ![Moodboard_BTR](https://github.com/elbuho12Jesus/The-Bull-Games/assets/55631505/9febf258-f973-4201-a381-a30b3179c2e8)
 ## Visual Goals
 **Characters description**
-- Main character:
+- Main Fighter:
 
 The main character is a simple human, who belongs to the medieval world.
 
@@ -21,13 +21,12 @@ The Bull Fighter represents a bull that was possessed by the soul of a demon, wh
 
 2. Possessed human
 
-This character wants to represent a human who has been possessed by a demon, which made his body invert and made him walk on 4 limbs.
+This character wants to represent a human who has been possessed by a demon, which made his body invert and made him walk on hands and feet.
 
 ![possessed_human](https://github.com/elbuho12Jesus/The-Bull-Games/assets/55631505/3397f9e5-82f6-46bd-a6f7-8fb88c5d2201)
 
 - Infernal Specter
-
-To make Infernal Specter, I thought about making a terrifying demon who could have much strength, be scary, and also be very agile, who has claws to hurt his enemy and horns to represent that he is a demon.
+When designing the Infernal Specter, I aimed to create a scary demon with lots of power, agility, sharp claws for attacking, and horns to show it's a demon.
 
 ![infernal_specter](https://github.com/elbuho12Jesus/The-Bull-Games/assets/55631505/65557eae-a22f-4889-9d9b-6970fe28a922)
 
@@ -38,7 +37,7 @@ To make Infernal Specter, I thought about making a terrifying demon who could ha
 The first scenario, corresponding to the first level, is set in an open world map. The peasant's village is represented on the map.
 Here, the houses and the farm are found, on the left side, in yellow.
 
-The main character is forced to go through the monster (Bull fighters) area and defeat them (green color), because the first challenge area is blocked by rocks that are represented by gray color.
+The Main Fighter is forced to go through the monsters (Bull fighters) area and defeat them (green color), because the first challenge area is blocked by rocks that are represented by gray color.
 
 In the first challenge area, the protagonist will find his magical skill that will help him become stronger.
 
@@ -50,7 +49,7 @@ Finally, he find the exit to the following level.
 
 - Scenario 2
 
-In the second stage, which corresponds to the second level, we find a castle, where in the center there is a red carpet that leads the way to the final boss.
+In the second scenario, which corresponds to the second level, we find a castle, where in the center there is a red carpet that leads the way to the final boss.
 
 The area is surrounded by monsters (Possessed Humans) that are represented by the green area.
 Our hero needs to go through the monster area to be able to face the final boss (Infernal Specter).
